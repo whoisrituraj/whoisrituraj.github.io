@@ -1,2 +1,2 @@
 # whoisrituraj.github.io
-Rituraj Srivastava · Product portfolio covering marketplaces, AI-assisted services, consumer subscriptions and mobile UX.
+Rituraj Srivastava · Portfolio covering product marketing, growth and product management across marketplaces, consumer subscriptions, AI-assisted services and mobile UX.
